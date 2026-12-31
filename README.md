@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Kiet%20Nguyen&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20engineer%20from%20Vietnam&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Kiet Nguyen" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Nguyen%20Anh%20Kiet&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20Developer%20from%20Vietnam&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Nguyen Anh Kiet" />
 
 <p align="center">
   <a href="https://github.com/koniz-dev">
@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://koniz-dev.github.io/koniz-portfolio/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/kiet-nguyen-583463276/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/koniz-dev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:kietna.work@gmail.com"><img src="https://img.shields.io/badge/Email-2CB67D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/koniz-dev/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://www.hackerrank.com/koniz_dev"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank" /></a>
